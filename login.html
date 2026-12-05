@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Abdullah Umar</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        h1 {
+            color: #ffffff;
+            text-shadow: 2px 2px 4px black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Login</h1>
+        <p>Welcome to My Student Portal</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="form.html">Registration</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="login.html">Login</a>
+    </nav>
+
+    <main>
+
+        <h2>Login to Your Account</h2>
+
+        <form action="#" method="post">
+
+            <label for="username">Username:</label>
+            <input type="text"
+                   id="username"
+                   name="username"
+                   minlength="5"
+                   required
+                   placeholder="Enter username">
+
+            <label for="password">Password:</label>
+            <input type="password"
+                   id="password"
+                   name="password"
+                   minlength="8"
+                   required
+                   placeholder="Enter password">
+
+            <br><br>
+
+            <input type="checkbox" id="remember" name="remember">
+            <label for="remember">Remember Me</label>
+
+            <br><br>
+
+            <button type="submit">Login</button>
+            <button type="reset">Reset</button>
+
+        </form>
+
+        <p>
+            Don't have an account?
+            <a href="form.html">Register Here</a>
+        </p>
+
+    </main>
+
+    <footer>
+        <p>Abdullah Umar | Roll No: 2601517</p>
+    </footer>
+
+</body>
+</html>

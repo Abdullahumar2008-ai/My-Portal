@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        h1 {
+            color: #174a7e;
+            text-shadow: 2px 2px 4px lightgray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Registration Form</h1>
+        <p>Abdullah Umar | Roll No: 2601517</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="form.html">Registration</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="login.html">Login</a>
+    </nav>
+
+    <main>
+        <form action="#" method="post">
+
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname"
+                pattern="[A-Za-z ]{3,40}"
+                minlength="3" maxlength="40" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password"
+                pattern="(?=.*[0-9])(?=.*[A-Z]).{8,}"
+                title="At least 8 characters, one uppercase letter and one digit"
+                required>
+
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age"
+                min="16" max="40" required>
+
+                <label for="mobile">Mobile Number:</label>
+                <input type="tel" id="mobile" name="mobile"
+                pattern="03[0-9]{9}"
+                title="Enter a Pakistani number like 03001234567"
+                required>
+
+                <label for="cnic">CNIC:</label>
+                <input type="text" id="cnic" name="cnic"
+                pattern="[0-9]{5}-[0-9]{7}-[0-9]"
+                title="Enter CNIC like 12345-1234567-1"
+                required>
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob"
+                max="2026-12-05" required>
+
+                <label for="city">City:</label>
+                <select id="city" name="city" required>
+                    <option value="">Select City</option>
+                    <option>Rawalpindi</option>
+                    <option>Islamabad</option>
+                    <option>Lahore</option>
+                    <option>Karachi</option>
+                    <option>Peshawar</option>
+                </select>
+
+                <label for="picture">Profile Picture:</label>
+                <input type="file" id="picture" name="picture"
+                accept="image/*">
+
+            </fieldset>
+
+            <h3>Gender</h3>
+
+            <input type="radio" id="male" name="gender" value="Male" required>
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+
+            <h3>Favourite Subjects</h3>
+
+            <input type="checkbox" id="pf" name="subject" value="PF">
+            <label for="pf">Programming Fundamentals</label>
+
+            <input type="checkbox" id="ict" name="subject" value="ICT">
+            <label for="ict">ICT</label>
+
+            <input type="checkbox" id="english" name="subject" value="English">
+            <label for="english">English</label>
+
+            <label for="address">Address:</label>
+            <textarea id="address" name="address" rows="4"></textarea>
+
+            <br><br>
+
+            <button type="submit">Submit Registration</button>
+            <button type="reset">Reset Form</button>
+
+        </form>
+    </main>
+
+    <footer>
+        <p>Abdullah Umar | Air University</p>
+    </footer>
+
+</body>
+</html>
